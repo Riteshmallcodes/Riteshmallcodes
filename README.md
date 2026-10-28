@@ -1,35 +1,22 @@
-# Riteshmallcodes
+<div align="center">
 
-> A modern software project: Riteshmallcodes
+# 👨‍💻 Ritesh Kumar Mall
+### **Postgraduate Scholar | Full-Stack Engineer | AI Products Builder**
 
-
----
-
-## ✨ Features
-
-- Modern developer experience
-- Automated CI/CD workflows
-- Robust security hygiene
-
----
-
-## 🚀 Getting Started
-
-### Installation
-
-```bash
-git clone https://github.com/Riteshmallcodes/Riteshmallcodes.git
-cd Riteshmallcodes
-```
+<p align="center">
+  <a href="https://adpockets.netlify.app/"><img src="https://img.shields.io/badge/Venture-Ad%20Pocket-007ACC?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
+  <a href="mailto:rmall8726@gmail.com"><img src="https://img.shields.io/badge/Email-rmall8726%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://instagram.com/thakur_pavan_mall"><img src="https://img.shields.io/badge/Instagram-@thakur_pavan_mall-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Location-Gorakhpur%2C%20India-success?style=for-the-badge" />
+</p>
 
 ---
 
-## 🤝 Contributing
-
-Please see [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
-
----
-
-## 📝 License
-
-Distributed under the MIT License. See `LICENSE` for details.
+```javascript
+const ritesh = {
+  profile: "Postgraduate Scholar in Software Engineering",
+  passion: "Architecting high-scale backend systems & intuitive frontends",
+  currentInitiative: "Building intelligent workflows & Maya AI @ Ad Pocket",
+  coreStack: ["Java", "PHP", "JavaScript", "SQL", "Clean UI/UX"],
+  exploring: "Applied Machine Learning & LLM Integrations"
+};
