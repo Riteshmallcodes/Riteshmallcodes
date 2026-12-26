@@ -4,7 +4,7 @@
 
 ### A developer from Gorakhpur building small tools for India's real problems 🇮🇳
 
-**Code, chai and consistency** ☕ — learning something new, building something every day.
+**Code and consistency** — learning something new, building something every day.
 
 <a href="https://adpockets.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Ad%20Pocket-FF9933?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:rmall8726@gmail.com"><img src="https://img.shields.io/badge/Email-Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
