@@ -1,3 +1,5 @@
+<div align="center"><img src="banner.png" alt="Riteshmallcodes" width="100%" /></div>
+
 <div align="center">
 
 # Hi there 👋 I'm Ritesh Kumar Mall
@@ -63,3 +65,4 @@ Need a website, a management system, or an AI tool for your business?
 🌐 **Portfolio:** [adpockets.netlify.app](https://adpockets.netlify.app/)
 
 Tell me what you want to build, and I'll reply with the next steps. Thank you! 🙏
+<div align="center"><img <div align="center"><img src="banner.png
