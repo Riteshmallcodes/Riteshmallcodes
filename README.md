@@ -44,16 +44,17 @@ backends, and above all: **things real users actually need.**
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,java,php,supabase,mysql,vercel,netlify,git,nodejs,cloudflare&perline=7" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,java,php,nodejs,mysql,supabase,firebase,vite,vercel,netlify,cloudflare,git,github,vscode&perline=9" alt="Tech stack" />
 
 </div>
 
-**Frontend:** HTML · CSS · JavaScript · React · React Native
-**Backend:** Java · PHP · Node.js · REST APIs
-**Database:** MySQL · Supabase
-**Deployment:** Vercel · Netlify · Cloudflare
-**Tools:** Git · GitHub
-**AI Tools:** Muse AI · ChatGPT · Claude AI · Gemini AI · AI Automation
+**Frontend:** HTML · CSS · JavaScript · React · React Native · Vite
+**Backend:** Java · PHP · Node.js · REST APIs · Authentication / Login Systems · File Upload Handling · Admin Dashboards
+**Database:** MySQL · Supabase · Firebase
+**Deployment:** Vercel · Netlify · Cloudflare · GitHub Pages · Domain & DNS Setup · Website Hosting
+**Tools:** Git · GitHub · VS Code · Canva
+**AI:** Muse AI · ChatGPT · Claude AI · Gemini AI · AI Automation · Prompt Engineering · LLM API Integration · Google Colab
+**Business:** SEO Basics · Payment Gateway (UPI / Razorpay) · Client Websites
 
 ---
 
