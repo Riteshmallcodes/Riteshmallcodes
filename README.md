@@ -1,5 +1,3 @@
-<div align="center"><img src="banner.png" alt="Riteshmallcodes" width="100%" /></div>
-
 <div align="center">
 
 # Hi there 👋 I'm Ritesh Kumar Mall
@@ -46,14 +44,16 @@ backends, and above all: **things real users actually need.**
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,php,js,react,nodejs,python,kotlin,mysql,postgres,tailwind,vite,vercel,netlify,git,github&perline=8" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,java,php,supabase,mysql,vercel,netlify,git,nodejs,cloudflare&perline=7" alt="Tech stack" />
 
 </div>
 
+**Frontend:** HTML · CSS · JavaScript · React · React Native
 **Backend:** Java · PHP · Node.js · REST APIs
-**Frontend:** JavaScript · React · React Native · Tailwind CSS
-**Database:** MySQL · PostgreSQL
-**AI:** LLM integrations · Applied ML · Automation
+**Database:** MySQL · Supabase
+**Deployment:** Vercel · Netlify · Cloudflare
+**Tools:** Git · GitHub
+**AI Tools:** Muse AI · ChatGPT · Claude AI · Gemini AI · AI Automation
 
 ---
 
@@ -65,4 +65,3 @@ Need a website, a management system, or an AI tool for your business?
 🌐 **Portfolio:** [adpockets.netlify.app](https://adpockets.netlify.app/)
 
 Tell me what you want to build, and I'll reply with the next steps. Thank you! 🙏
-<div align="center"><img <div align="center"><img src="banner.png
